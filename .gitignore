@@ -1,4 +1,7 @@
 # Prerequisites
+**/.idea
+**/.pio
+
 *.d
 
 # Compiled Object files
